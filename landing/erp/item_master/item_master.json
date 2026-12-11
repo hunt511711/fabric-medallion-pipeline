@@ -1,0 +1,6402 @@
+[
+ {
+  "item_id": "I00001",
+  "description": "Tools item 1",
+  "category": "Tools",
+  "unit_cost": 56.91,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00002",
+  "description": "Fasteners item 2",
+  "category": "Fasteners",
+  "unit_cost": 49.42,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00003",
+  "description": "Hardware item 3",
+  "category": "Hardware",
+  "unit_cost": 54.65,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00004",
+  "description": "Lawn & Garden item 4",
+  "category": "Lawn & Garden",
+  "unit_cost": 25.56,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00005",
+  "description": "Lawn & Garden item 5",
+  "category": "Lawn & Garden",
+  "unit_cost": 4.3,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00006",
+  "description": "Electrical item 6",
+  "category": "Electrical",
+  "unit_cost": 38.13,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00007",
+  "description": "Janitorial item 7",
+  "category": "Janitorial",
+  "unit_cost": 35.46,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00008",
+  "description": "Hardware item 8",
+  "category": "Hardware",
+  "unit_cost": 33.75,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00009",
+  "description": "Plumbing item 9",
+  "category": "Plumbing",
+  "unit_cost": 32.81,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00010",
+  "description": "Plumbing item 10",
+  "category": "Plumbing",
+  "unit_cost": 6.9,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00011",
+  "description": "Tools item 11",
+  "category": "Tools",
+  "unit_cost": 6.57,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00012",
+  "description": "Janitorial item 12",
+  "category": "Janitorial",
+  "unit_cost": 12.99,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00013",
+  "description": "Tools item 13",
+  "category": "Tools",
+  "unit_cost": 28.36,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00014",
+  "description": "Electrical item 14",
+  "category": "Electrical",
+  "unit_cost": 47.83,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00015",
+  "description": "Paint item 15",
+  "category": "Paint",
+  "unit_cost": 31.89,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00016",
+  "description": "Paint item 16",
+  "category": "Paint",
+  "unit_cost": 36.85,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00017",
+  "description": "Lawn & Garden item 17",
+  "category": "Lawn & Garden",
+  "unit_cost": 10.57,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00018",
+  "description": "Housewares item 18",
+  "category": "Housewares",
+  "unit_cost": 25.76,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00019",
+  "description": "Janitorial item 19",
+  "category": "Janitorial",
+  "unit_cost": 47.51,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00020",
+  "description": "Tools item 20",
+  "category": "Tools",
+  "unit_cost": 35.99,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00021",
+  "description": "Fasteners item 21",
+  "category": "Fasteners",
+  "unit_cost": 50.53,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00022",
+  "description": "Fasteners item 22",
+  "category": "Fasteners",
+  "unit_cost": 4.39,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00023",
+  "description": "Housewares item 23",
+  "category": "Housewares",
+  "unit_cost": 17.65,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00024",
+  "description": "Tools item 24",
+  "category": "Tools",
+  "unit_cost": 2.14,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00025",
+  "description": "Janitorial item 25",
+  "category": "Janitorial",
+  "unit_cost": 7.73,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00026",
+  "description": "Paint item 26",
+  "category": "Paint",
+  "unit_cost": 8.46,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00027",
+  "description": "Housewares item 27",
+  "category": "Housewares",
+  "unit_cost": 5.57,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00028",
+  "description": "Paint item 28",
+  "category": "Paint",
+  "unit_cost": 53.1,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00029",
+  "description": "Paint item 29",
+  "category": "Paint",
+  "unit_cost": 42.62,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00030",
+  "description": "Lawn & Garden item 30",
+  "category": "Lawn & Garden",
+  "unit_cost": 57.5,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00031",
+  "description": "Plumbing item 31",
+  "category": "Plumbing",
+  "unit_cost": 14.53,
+  "case_pack": 4,
+  "is_active": false
+ },
+ {
+  "item_id": "I00032",
+  "description": "Janitorial item 32",
+  "category": "Janitorial",
+  "unit_cost": 11.59,
+  "case_pack": 6,
+  "is_active": false
+ },
+ {
+  "item_id": "I00033",
+  "description": "Lawn & Garden item 33",
+  "category": "Lawn & Garden",
+  "unit_cost": 32.45,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00034",
+  "description": "Plumbing item 34",
+  "category": "Plumbing",
+  "unit_cost": 41.68,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00035",
+  "description": "Hardware item 35",
+  "category": "Hardware",
+  "unit_cost": 27.83,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00036",
+  "description": "Lawn & Garden item 36",
+  "category": "Lawn & Garden",
+  "unit_cost": 24.13,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00037",
+  "description": "Hardware item 37",
+  "category": "Hardware",
+  "unit_cost": 12.08,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00038",
+  "description": "Fasteners item 38",
+  "category": "Fasteners",
+  "unit_cost": 20.93,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00039",
+  "description": "Janitorial item 39",
+  "category": "Janitorial",
+  "unit_cost": 9.75,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00040",
+  "description": "Janitorial item 40",
+  "category": "Janitorial",
+  "unit_cost": 2.31,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00041",
+  "description": "Plumbing item 41",
+  "category": "Plumbing",
+  "unit_cost": 38.36,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00042",
+  "description": "Housewares item 42",
+  "category": "Housewares",
+  "unit_cost": 8.07,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00043",
+  "description": "Housewares item 43",
+  "category": "Housewares",
+  "unit_cost": 29.24,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00044",
+  "description": "Fasteners item 44",
+  "category": "Fasteners",
+  "unit_cost": 45.18,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00045",
+  "description": "Plumbing item 45",
+  "category": "Plumbing",
+  "unit_cost": 31.37,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00046",
+  "description": "Seasonal item 46",
+  "category": "Seasonal",
+  "unit_cost": 22.22,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00047",
+  "description": "Seasonal item 47",
+  "category": "Seasonal",
+  "unit_cost": 18.45,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00048",
+  "description": "Paint item 48",
+  "category": "Paint",
+  "unit_cost": 31.49,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00049",
+  "description": "Electrical item 49",
+  "category": "Electrical",
+  "unit_cost": 32.33,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00050",
+  "description": "Electrical item 50",
+  "category": "Electrical",
+  "unit_cost": 37.1,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00051",
+  "description": "Lawn & Garden item 51",
+  "category": "Lawn & Garden",
+  "unit_cost": 44.6,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00052",
+  "description": "Housewares item 52",
+  "category": "Housewares",
+  "unit_cost": 21.85,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00053",
+  "description": "Paint item 53",
+  "category": "Paint",
+  "unit_cost": 28.76,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00054",
+  "description": "Tools item 54",
+  "category": "Tools",
+  "unit_cost": 27.28,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00055",
+  "description": "Tools item 55",
+  "category": "Tools",
+  "unit_cost": 5.57,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00056",
+  "description": "Electrical item 56",
+  "category": "Electrical",
+  "unit_cost": 20.79,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00057",
+  "description": "Janitorial item 57",
+  "category": "Janitorial",
+  "unit_cost": 50.55,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00058",
+  "description": "Tools item 58",
+  "category": "Tools",
+  "unit_cost": 48.14,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00059",
+  "description": "Fasteners item 59",
+  "category": "Fasteners",
+  "unit_cost": 54.66,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00060",
+  "description": "Plumbing item 60",
+  "category": "Plumbing",
+  "unit_cost": 26.49,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00061",
+  "description": "Lawn & Garden item 61",
+  "category": "Lawn & Garden",
+  "unit_cost": 28.22,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00062",
+  "description": "Plumbing item 62",
+  "category": "Plumbing",
+  "unit_cost": 59.59,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00063",
+  "description": "Housewares item 63",
+  "category": "Housewares",
+  "unit_cost": 48.54,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00064",
+  "description": "Janitorial item 64",
+  "category": "Janitorial",
+  "unit_cost": 58.83,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00065",
+  "description": "Seasonal item 65",
+  "category": "Seasonal",
+  "unit_cost": 8.55,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00066",
+  "description": "Fasteners item 66",
+  "category": "Fasteners",
+  "unit_cost": 31.97,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00067",
+  "description": "Electrical item 67",
+  "category": "Electrical",
+  "unit_cost": 49.71,
+  "case_pack": 4,
+  "is_active": false
+ },
+ {
+  "item_id": "I00068",
+  "description": "Electrical item 68",
+  "category": "Electrical",
+  "unit_cost": 18.14,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00069",
+  "description": "Tools item 69",
+  "category": "Tools",
+  "unit_cost": 16.15,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00070",
+  "description": "Hardware item 70",
+  "category": "Hardware",
+  "unit_cost": 54.67,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00071",
+  "description": "Janitorial item 71",
+  "category": "Janitorial",
+  "unit_cost": 49.05,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00072",
+  "description": "Seasonal item 72",
+  "category": "Seasonal",
+  "unit_cost": 8.54,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00073",
+  "description": "Hardware item 73",
+  "category": "Hardware",
+  "unit_cost": 52.47,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00074",
+  "description": "Plumbing item 74",
+  "category": "Plumbing",
+  "unit_cost": 11.0,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00075",
+  "description": "Fasteners item 75",
+  "category": "Fasteners",
+  "unit_cost": 33.74,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00076",
+  "description": "Seasonal item 76",
+  "category": "Seasonal",
+  "unit_cost": 33.68,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00077",
+  "description": "Hardware item 77",
+  "category": "Hardware",
+  "unit_cost": 15.51,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00078",
+  "description": "Fasteners item 78",
+  "category": "Fasteners",
+  "unit_cost": 30.86,
+  "case_pack": 24,
+  "is_active": false
+ },
+ {
+  "item_id": "I00079",
+  "description": "Fasteners item 79",
+  "category": "Fasteners",
+  "unit_cost": 27.04,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00080",
+  "description": "Janitorial item 80",
+  "category": "Janitorial",
+  "unit_cost": 31.12,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00081",
+  "description": "Seasonal item 81",
+  "category": "Seasonal",
+  "unit_cost": 48.6,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00082",
+  "description": "Seasonal item 82",
+  "category": "Seasonal",
+  "unit_cost": 52.69,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00083",
+  "description": "Electrical item 83",
+  "category": "Electrical",
+  "unit_cost": 50.53,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00084",
+  "description": "Lawn & Garden item 84",
+  "category": "Lawn & Garden",
+  "unit_cost": 26.97,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00085",
+  "description": "Lawn & Garden item 85",
+  "category": "Lawn & Garden",
+  "unit_cost": 5.13,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00086",
+  "description": "Plumbing item 86",
+  "category": "Plumbing",
+  "unit_cost": 56.42,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00087",
+  "description": "Plumbing item 87",
+  "category": "Plumbing",
+  "unit_cost": 58.08,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00088",
+  "description": "Fasteners item 88",
+  "category": "Fasteners",
+  "unit_cost": 24.38,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00089",
+  "description": "Electrical item 89",
+  "category": "Electrical",
+  "unit_cost": 10.36,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00090",
+  "description": "Lawn & Garden item 90",
+  "category": "Lawn & Garden",
+  "unit_cost": 20.88,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00091",
+  "description": "Fasteners item 91",
+  "category": "Fasteners",
+  "unit_cost": 43.55,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00092",
+  "description": "Housewares item 92",
+  "category": "Housewares",
+  "unit_cost": 26.88,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00093",
+  "description": "Seasonal item 93",
+  "category": "Seasonal",
+  "unit_cost": 37.74,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00094",
+  "description": "Fasteners item 94",
+  "category": "Fasteners",
+  "unit_cost": 59.12,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00095",
+  "description": "Fasteners item 95",
+  "category": "Fasteners",
+  "unit_cost": 5.78,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00096",
+  "description": "Plumbing item 96",
+  "category": "Plumbing",
+  "unit_cost": 16.81,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00097",
+  "description": "Paint item 97",
+  "category": "Paint",
+  "unit_cost": 24.83,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00098",
+  "description": "Janitorial item 98",
+  "category": "Janitorial",
+  "unit_cost": 30.08,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00099",
+  "description": "Hardware item 99",
+  "category": "Hardware",
+  "unit_cost": 48.14,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00100",
+  "description": "Fasteners item 100",
+  "category": "Fasteners",
+  "unit_cost": 16.72,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00101",
+  "description": "Paint item 101",
+  "category": "Paint",
+  "unit_cost": 5.76,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00102",
+  "description": "Fasteners item 102",
+  "category": "Fasteners",
+  "unit_cost": 27.66,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00103",
+  "description": "Lawn & Garden item 103",
+  "category": "Lawn & Garden",
+  "unit_cost": 55.66,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00104",
+  "description": "Hardware item 104",
+  "category": "Hardware",
+  "unit_cost": 31.99,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00105",
+  "description": "Plumbing item 105",
+  "category": "Plumbing",
+  "unit_cost": 16.3,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00106",
+  "description": "Paint item 106",
+  "category": "Paint",
+  "unit_cost": 38.02,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00107",
+  "description": "Paint item 107",
+  "category": "Paint",
+  "unit_cost": 27.18,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00108",
+  "description": "Hardware item 108",
+  "category": "Hardware",
+  "unit_cost": 59.67,
+  "case_pack": 1,
+  "is_active": false
+ },
+ {
+  "item_id": "I00109",
+  "description": "Seasonal item 109",
+  "category": "Seasonal",
+  "unit_cost": 33.42,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00110",
+  "description": "Electrical item 110",
+  "category": "Electrical",
+  "unit_cost": 56.13,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00111",
+  "description": "Lawn & Garden item 111",
+  "category": "Lawn & Garden",
+  "unit_cost": 39.67,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00112",
+  "description": "Lawn & Garden item 112",
+  "category": "Lawn & Garden",
+  "unit_cost": 58.24,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00113",
+  "description": "Electrical item 113",
+  "category": "Electrical",
+  "unit_cost": 21.09,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00114",
+  "description": "Tools item 114",
+  "category": "Tools",
+  "unit_cost": 58.93,
+  "case_pack": 4,
+  "is_active": false
+ },
+ {
+  "item_id": "I00115",
+  "description": "Paint item 115",
+  "category": "Paint",
+  "unit_cost": 26.3,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00116",
+  "description": "Lawn & Garden item 116",
+  "category": "Lawn & Garden",
+  "unit_cost": 52.34,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00117",
+  "description": "Paint item 117",
+  "category": "Paint",
+  "unit_cost": 3.48,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00118",
+  "description": "Housewares item 118",
+  "category": "Housewares",
+  "unit_cost": 1.01,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00119",
+  "description": "Seasonal item 119",
+  "category": "Seasonal",
+  "unit_cost": 19.95,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00120",
+  "description": "Paint item 120",
+  "category": "Paint",
+  "unit_cost": 13.7,
+  "case_pack": 4,
+  "is_active": false
+ },
+ {
+  "item_id": "I00121",
+  "description": "Lawn & Garden item 121",
+  "category": "Lawn & Garden",
+  "unit_cost": 5.77,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00122",
+  "description": "Electrical item 122",
+  "category": "Electrical",
+  "unit_cost": 15.49,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00123",
+  "description": "Fasteners item 123",
+  "category": "Fasteners",
+  "unit_cost": 9.32,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00124",
+  "description": "Hardware item 124",
+  "category": "Hardware",
+  "unit_cost": 18.54,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00125",
+  "description": "Seasonal item 125",
+  "category": "Seasonal",
+  "unit_cost": 51.31,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00126",
+  "description": "Janitorial item 126",
+  "category": "Janitorial",
+  "unit_cost": 23.86,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00127",
+  "description": "Housewares item 127",
+  "category": "Housewares",
+  "unit_cost": 9.65,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00128",
+  "description": "Hardware item 128",
+  "category": "Hardware",
+  "unit_cost": 49.63,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00129",
+  "description": "Seasonal item 129",
+  "category": "Seasonal",
+  "unit_cost": 9.05,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00130",
+  "description": "Janitorial item 130",
+  "category": "Janitorial",
+  "unit_cost": 50.23,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00131",
+  "description": "Janitorial item 131",
+  "category": "Janitorial",
+  "unit_cost": 48.04,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00132",
+  "description": "Hardware item 132",
+  "category": "Hardware",
+  "unit_cost": 8.68,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00133",
+  "description": "Lawn & Garden item 133",
+  "category": "Lawn & Garden",
+  "unit_cost": 50.28,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00134",
+  "description": "Hardware item 134",
+  "category": "Hardware",
+  "unit_cost": 37.87,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00135",
+  "description": "Hardware item 135",
+  "category": "Hardware",
+  "unit_cost": 27.85,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00136",
+  "description": "Seasonal item 136",
+  "category": "Seasonal",
+  "unit_cost": 53.95,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00137",
+  "description": "Fasteners item 137",
+  "category": "Fasteners",
+  "unit_cost": 44.95,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00138",
+  "description": "Fasteners item 138",
+  "category": "Fasteners",
+  "unit_cost": 50.89,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00139",
+  "description": "Electrical item 139",
+  "category": "Electrical",
+  "unit_cost": 14.46,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00140",
+  "description": "Lawn & Garden item 140",
+  "category": "Lawn & Garden",
+  "unit_cost": 5.34,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00141",
+  "description": "Janitorial item 141",
+  "category": "Janitorial",
+  "unit_cost": 38.26,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00142",
+  "description": "Plumbing item 142",
+  "category": "Plumbing",
+  "unit_cost": 20.44,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00143",
+  "description": "Plumbing item 143",
+  "category": "Plumbing",
+  "unit_cost": 1.54,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00144",
+  "description": "Fasteners item 144",
+  "category": "Fasteners",
+  "unit_cost": 41.78,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00145",
+  "description": "Seasonal item 145",
+  "category": "Seasonal",
+  "unit_cost": 17.7,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00146",
+  "description": "Fasteners item 146",
+  "category": "Fasteners",
+  "unit_cost": 59.6,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00147",
+  "description": "Fasteners item 147",
+  "category": "Fasteners",
+  "unit_cost": 56.23,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00148",
+  "description": "Fasteners item 148",
+  "category": "Fasteners",
+  "unit_cost": 49.34,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00149",
+  "description": "Lawn & Garden item 149",
+  "category": "Lawn & Garden",
+  "unit_cost": 13.22,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00150",
+  "description": "Fasteners item 150",
+  "category": "Fasteners",
+  "unit_cost": 9.19,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00151",
+  "description": "Tools item 151",
+  "category": "Tools",
+  "unit_cost": 8.65,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00152",
+  "description": "Fasteners item 152",
+  "category": "Fasteners",
+  "unit_cost": 42.44,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00153",
+  "description": "Housewares item 153",
+  "category": "Housewares",
+  "unit_cost": 24.13,
+  "case_pack": 4,
+  "is_active": false
+ },
+ {
+  "item_id": "I00154",
+  "description": "Housewares item 154",
+  "category": "Housewares",
+  "unit_cost": 41.15,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00155",
+  "description": "Plumbing item 155",
+  "category": "Plumbing",
+  "unit_cost": 25.44,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00156",
+  "description": "Tools item 156",
+  "category": "Tools",
+  "unit_cost": 0.9,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00157",
+  "description": "Fasteners item 157",
+  "category": "Fasteners",
+  "unit_cost": 56.44,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00158",
+  "description": "Paint item 158",
+  "category": "Paint",
+  "unit_cost": 15.79,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00159",
+  "description": "Janitorial item 159",
+  "category": "Janitorial",
+  "unit_cost": 5.32,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00160",
+  "description": "Hardware item 160",
+  "category": "Hardware",
+  "unit_cost": 17.41,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00161",
+  "description": "Paint item 161",
+  "category": "Paint",
+  "unit_cost": 38.39,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00162",
+  "description": "Paint item 162",
+  "category": "Paint",
+  "unit_cost": 26.63,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00163",
+  "description": "Tools item 163",
+  "category": "Tools",
+  "unit_cost": 47.28,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00164",
+  "description": "Lawn & Garden item 164",
+  "category": "Lawn & Garden",
+  "unit_cost": 54.87,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00165",
+  "description": "Fasteners item 165",
+  "category": "Fasteners",
+  "unit_cost": 3.73,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00166",
+  "description": "Plumbing item 166",
+  "category": "Plumbing",
+  "unit_cost": 38.95,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00167",
+  "description": "Seasonal item 167",
+  "category": "Seasonal",
+  "unit_cost": 8.34,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00168",
+  "description": "Paint item 168",
+  "category": "Paint",
+  "unit_cost": 18.43,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00169",
+  "description": "Electrical item 169",
+  "category": "Electrical",
+  "unit_cost": 18.61,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00170",
+  "description": "Fasteners item 170",
+  "category": "Fasteners",
+  "unit_cost": 10.71,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00171",
+  "description": "Seasonal item 171",
+  "category": "Seasonal",
+  "unit_cost": 54.43,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00172",
+  "description": "Housewares item 172",
+  "category": "Housewares",
+  "unit_cost": 54.45,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00173",
+  "description": "Seasonal item 173",
+  "category": "Seasonal",
+  "unit_cost": 12.19,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00174",
+  "description": "Seasonal item 174",
+  "category": "Seasonal",
+  "unit_cost": 6.19,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00175",
+  "description": "Janitorial item 175",
+  "category": "Janitorial",
+  "unit_cost": 12.77,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00176",
+  "description": "Lawn & Garden item 176",
+  "category": "Lawn & Garden",
+  "unit_cost": 23.46,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00177",
+  "description": "Paint item 177",
+  "category": "Paint",
+  "unit_cost": 20.82,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00178",
+  "description": "Janitorial item 178",
+  "category": "Janitorial",
+  "unit_cost": 58.09,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00179",
+  "description": "Seasonal item 179",
+  "category": "Seasonal",
+  "unit_cost": 38.07,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00180",
+  "description": "Electrical item 180",
+  "category": "Electrical",
+  "unit_cost": 23.57,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00181",
+  "description": "Paint item 181",
+  "category": "Paint",
+  "unit_cost": 51.04,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00182",
+  "description": "Lawn & Garden item 182",
+  "category": "Lawn & Garden",
+  "unit_cost": 42.8,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00183",
+  "description": "Housewares item 183",
+  "category": "Housewares",
+  "unit_cost": 0.81,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00184",
+  "description": "Seasonal item 184",
+  "category": "Seasonal",
+  "unit_cost": 51.44,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00185",
+  "description": "Fasteners item 185",
+  "category": "Fasteners",
+  "unit_cost": 14.05,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00186",
+  "description": "Fasteners item 186",
+  "category": "Fasteners",
+  "unit_cost": 56.54,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00187",
+  "description": "Hardware item 187",
+  "category": "Hardware",
+  "unit_cost": 0.88,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00188",
+  "description": "Hardware item 188",
+  "category": "Hardware",
+  "unit_cost": 39.01,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00189",
+  "description": "Paint item 189",
+  "category": "Paint",
+  "unit_cost": 32.07,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00190",
+  "description": "Fasteners item 190",
+  "category": "Fasteners",
+  "unit_cost": 6.69,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00191",
+  "description": "Janitorial item 191",
+  "category": "Janitorial",
+  "unit_cost": 12.15,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00192",
+  "description": "Janitorial item 192",
+  "category": "Janitorial",
+  "unit_cost": 0.87,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00193",
+  "description": "Housewares item 193",
+  "category": "Housewares",
+  "unit_cost": 17.29,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00194",
+  "description": "Electrical item 194",
+  "category": "Electrical",
+  "unit_cost": 28.94,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00195",
+  "description": "Hardware item 195",
+  "category": "Hardware",
+  "unit_cost": 57.67,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00196",
+  "description": "Electrical item 196",
+  "category": "Electrical",
+  "unit_cost": 30.3,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00197",
+  "description": "Electrical item 197",
+  "category": "Electrical",
+  "unit_cost": 40.31,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00198",
+  "description": "Hardware item 198",
+  "category": "Hardware",
+  "unit_cost": 41.99,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00199",
+  "description": "Lawn & Garden item 199",
+  "category": "Lawn & Garden",
+  "unit_cost": 12.53,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00200",
+  "description": "Seasonal item 200",
+  "category": "Seasonal",
+  "unit_cost": 4.79,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00201",
+  "description": "Paint item 201",
+  "category": "Paint",
+  "unit_cost": 46.14,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00202",
+  "description": "Electrical item 202",
+  "category": "Electrical",
+  "unit_cost": 16.49,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00203",
+  "description": "Janitorial item 203",
+  "category": "Janitorial",
+  "unit_cost": 30.15,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00204",
+  "description": "Housewares item 204",
+  "category": "Housewares",
+  "unit_cost": 25.49,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00205",
+  "description": "Plumbing item 205",
+  "category": "Plumbing",
+  "unit_cost": 55.38,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00206",
+  "description": "Janitorial item 206",
+  "category": "Janitorial",
+  "unit_cost": 9.2,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00207",
+  "description": "Plumbing item 207",
+  "category": "Plumbing",
+  "unit_cost": 24.08,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00208",
+  "description": "Fasteners item 208",
+  "category": "Fasteners",
+  "unit_cost": 55.95,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00209",
+  "description": "Seasonal item 209",
+  "category": "Seasonal",
+  "unit_cost": 44.98,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00210",
+  "description": "Lawn & Garden item 210",
+  "category": "Lawn & Garden",
+  "unit_cost": 50.48,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00211",
+  "description": "Fasteners item 211",
+  "category": "Fasteners",
+  "unit_cost": 0.97,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00212",
+  "description": "Lawn & Garden item 212",
+  "category": "Lawn & Garden",
+  "unit_cost": 57.37,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00213",
+  "description": "Electrical item 213",
+  "category": "Electrical",
+  "unit_cost": 23.3,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00214",
+  "description": "Lawn & Garden item 214",
+  "category": "Lawn & Garden",
+  "unit_cost": 6.0,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00215",
+  "description": "Seasonal item 215",
+  "category": "Seasonal",
+  "unit_cost": 55.23,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00216",
+  "description": "Housewares item 216",
+  "category": "Housewares",
+  "unit_cost": 2.59,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00217",
+  "description": "Lawn & Garden item 217",
+  "category": "Lawn & Garden",
+  "unit_cost": 3.21,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00218",
+  "description": "Hardware item 218",
+  "category": "Hardware",
+  "unit_cost": 16.02,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00219",
+  "description": "Tools item 219",
+  "category": "Tools",
+  "unit_cost": 22.29,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00220",
+  "description": "Janitorial item 220",
+  "category": "Janitorial",
+  "unit_cost": 3.38,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00221",
+  "description": "Paint item 221",
+  "category": "Paint",
+  "unit_cost": 1.02,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00222",
+  "description": "Fasteners item 222",
+  "category": "Fasteners",
+  "unit_cost": 2.24,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00223",
+  "description": "Housewares item 223",
+  "category": "Housewares",
+  "unit_cost": 57.27,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00224",
+  "description": "Lawn & Garden item 224",
+  "category": "Lawn & Garden",
+  "unit_cost": 49.04,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00225",
+  "description": "Plumbing item 225",
+  "category": "Plumbing",
+  "unit_cost": 1.32,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00226",
+  "description": "Plumbing item 226",
+  "category": "Plumbing",
+  "unit_cost": 36.75,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00227",
+  "description": "Housewares item 227",
+  "category": "Housewares",
+  "unit_cost": 22.22,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00228",
+  "description": "Electrical item 228",
+  "category": "Electrical",
+  "unit_cost": 23.99,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00229",
+  "description": "Fasteners item 229",
+  "category": "Fasteners",
+  "unit_cost": 39.25,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00230",
+  "description": "Tools item 230",
+  "category": "Tools",
+  "unit_cost": 10.31,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00231",
+  "description": "Fasteners item 231",
+  "category": "Fasteners",
+  "unit_cost": 16.48,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00232",
+  "description": "Lawn & Garden item 232",
+  "category": "Lawn & Garden",
+  "unit_cost": 30.31,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00233",
+  "description": "Plumbing item 233",
+  "category": "Plumbing",
+  "unit_cost": 25.48,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00234",
+  "description": "Electrical item 234",
+  "category": "Electrical",
+  "unit_cost": 45.08,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00235",
+  "description": "Paint item 235",
+  "category": "Paint",
+  "unit_cost": 18.19,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00236",
+  "description": "Paint item 236",
+  "category": "Paint",
+  "unit_cost": 44.49,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00237",
+  "description": "Plumbing item 237",
+  "category": "Plumbing",
+  "unit_cost": 15.32,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00238",
+  "description": "Janitorial item 238",
+  "category": "Janitorial",
+  "unit_cost": 11.94,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00239",
+  "description": "Electrical item 239",
+  "category": "Electrical",
+  "unit_cost": 30.83,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00240",
+  "description": "Fasteners item 240",
+  "category": "Fasteners",
+  "unit_cost": 39.48,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00241",
+  "description": "Housewares item 241",
+  "category": "Housewares",
+  "unit_cost": 53.06,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00242",
+  "description": "Tools item 242",
+  "category": "Tools",
+  "unit_cost": 3.19,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00243",
+  "description": "Hardware item 243",
+  "category": "Hardware",
+  "unit_cost": 12.02,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00244",
+  "description": "Fasteners item 244",
+  "category": "Fasteners",
+  "unit_cost": 22.84,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00245",
+  "description": "Paint item 245",
+  "category": "Paint",
+  "unit_cost": 46.68,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00246",
+  "description": "Janitorial item 246",
+  "category": "Janitorial",
+  "unit_cost": 42.81,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00247",
+  "description": "Tools item 247",
+  "category": "Tools",
+  "unit_cost": 20.93,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00248",
+  "description": "Paint item 248",
+  "category": "Paint",
+  "unit_cost": 3.06,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00249",
+  "description": "Tools item 249",
+  "category": "Tools",
+  "unit_cost": 25.01,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00250",
+  "description": "Paint item 250",
+  "category": "Paint",
+  "unit_cost": 5.41,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00251",
+  "description": "Seasonal item 251",
+  "category": "Seasonal",
+  "unit_cost": 29.42,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00252",
+  "description": "Lawn & Garden item 252",
+  "category": "Lawn & Garden",
+  "unit_cost": 40.11,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00253",
+  "description": "Fasteners item 253",
+  "category": "Fasteners",
+  "unit_cost": 39.46,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00254",
+  "description": "Lawn & Garden item 254",
+  "category": "Lawn & Garden",
+  "unit_cost": 59.3,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00255",
+  "description": "Hardware item 255",
+  "category": "Hardware",
+  "unit_cost": 19.29,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00256",
+  "description": "Lawn & Garden item 256",
+  "category": "Lawn & Garden",
+  "unit_cost": 25.45,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00257",
+  "description": "Lawn & Garden item 257",
+  "category": "Lawn & Garden",
+  "unit_cost": 43.9,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00258",
+  "description": "Lawn & Garden item 258",
+  "category": "Lawn & Garden",
+  "unit_cost": 54.18,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00259",
+  "description": "Fasteners item 259",
+  "category": "Fasteners",
+  "unit_cost": 24.85,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00260",
+  "description": "Plumbing item 260",
+  "category": "Plumbing",
+  "unit_cost": 8.49,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00261",
+  "description": "Lawn & Garden item 261",
+  "category": "Lawn & Garden",
+  "unit_cost": 6.07,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00262",
+  "description": "Seasonal item 262",
+  "category": "Seasonal",
+  "unit_cost": 10.96,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00263",
+  "description": "Seasonal item 263",
+  "category": "Seasonal",
+  "unit_cost": 10.97,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00264",
+  "description": "Housewares item 264",
+  "category": "Housewares",
+  "unit_cost": 45.41,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00265",
+  "description": "Hardware item 265",
+  "category": "Hardware",
+  "unit_cost": 58.55,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00266",
+  "description": "Janitorial item 266",
+  "category": "Janitorial",
+  "unit_cost": 55.63,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00267",
+  "description": "Janitorial item 267",
+  "category": "Janitorial",
+  "unit_cost": 41.54,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00268",
+  "description": "Electrical item 268",
+  "category": "Electrical",
+  "unit_cost": 37.57,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00269",
+  "description": "Housewares item 269",
+  "category": "Housewares",
+  "unit_cost": 11.63,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00270",
+  "description": "Seasonal item 270",
+  "category": "Seasonal",
+  "unit_cost": 10.06,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00271",
+  "description": "Electrical item 271",
+  "category": "Electrical",
+  "unit_cost": 58.26,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00272",
+  "description": "Seasonal item 272",
+  "category": "Seasonal",
+  "unit_cost": 50.68,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00273",
+  "description": "Tools item 273",
+  "category": "Tools",
+  "unit_cost": 7.77,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00274",
+  "description": "Paint item 274",
+  "category": "Paint",
+  "unit_cost": 39.22,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00275",
+  "description": "Lawn & Garden item 275",
+  "category": "Lawn & Garden",
+  "unit_cost": 23.84,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00276",
+  "description": "Housewares item 276",
+  "category": "Housewares",
+  "unit_cost": 11.38,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00277",
+  "description": "Housewares item 277",
+  "category": "Housewares",
+  "unit_cost": 28.34,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00278",
+  "description": "Housewares item 278",
+  "category": "Housewares",
+  "unit_cost": 50.32,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00279",
+  "description": "Fasteners item 279",
+  "category": "Fasteners",
+  "unit_cost": 8.4,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00280",
+  "description": "Housewares item 280",
+  "category": "Housewares",
+  "unit_cost": 30.66,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00281",
+  "description": "Plumbing item 281",
+  "category": "Plumbing",
+  "unit_cost": 5.67,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00282",
+  "description": "Seasonal item 282",
+  "category": "Seasonal",
+  "unit_cost": 5.53,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00283",
+  "description": "Plumbing item 283",
+  "category": "Plumbing",
+  "unit_cost": 2.33,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00284",
+  "description": "Fasteners item 284",
+  "category": "Fasteners",
+  "unit_cost": 12.27,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00285",
+  "description": "Plumbing item 285",
+  "category": "Plumbing",
+  "unit_cost": 41.42,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00286",
+  "description": "Tools item 286",
+  "category": "Tools",
+  "unit_cost": 36.94,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00287",
+  "description": "Janitorial item 287",
+  "category": "Janitorial",
+  "unit_cost": 17.08,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00288",
+  "description": "Seasonal item 288",
+  "category": "Seasonal",
+  "unit_cost": 57.89,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00289",
+  "description": "Paint item 289",
+  "category": "Paint",
+  "unit_cost": 37.26,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00290",
+  "description": "Hardware item 290",
+  "category": "Hardware",
+  "unit_cost": 12.58,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00291",
+  "description": "Paint item 291",
+  "category": "Paint",
+  "unit_cost": 41.04,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00292",
+  "description": "Paint item 292",
+  "category": "Paint",
+  "unit_cost": 7.61,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00293",
+  "description": "Tools item 293",
+  "category": "Tools",
+  "unit_cost": 58.0,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00294",
+  "description": "Janitorial item 294",
+  "category": "Janitorial",
+  "unit_cost": 41.57,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00295",
+  "description": "Seasonal item 295",
+  "category": "Seasonal",
+  "unit_cost": 38.08,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00296",
+  "description": "Tools item 296",
+  "category": "Tools",
+  "unit_cost": 16.47,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00297",
+  "description": "Tools item 297",
+  "category": "Tools",
+  "unit_cost": 20.39,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00298",
+  "description": "Plumbing item 298",
+  "category": "Plumbing",
+  "unit_cost": 37.23,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00299",
+  "description": "Seasonal item 299",
+  "category": "Seasonal",
+  "unit_cost": 15.82,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00300",
+  "description": "Tools item 300",
+  "category": "Tools",
+  "unit_cost": 44.2,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00301",
+  "description": "Paint item 301",
+  "category": "Paint",
+  "unit_cost": 37.27,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00302",
+  "description": "Tools item 302",
+  "category": "Tools",
+  "unit_cost": 53.82,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00303",
+  "description": "Janitorial item 303",
+  "category": "Janitorial",
+  "unit_cost": 39.46,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00304",
+  "description": "Janitorial item 304",
+  "category": "Janitorial",
+  "unit_cost": 21.81,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00305",
+  "description": "Seasonal item 305",
+  "category": "Seasonal",
+  "unit_cost": 14.08,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00306",
+  "description": "Plumbing item 306",
+  "category": "Plumbing",
+  "unit_cost": 12.89,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00307",
+  "description": "Plumbing item 307",
+  "category": "Plumbing",
+  "unit_cost": 8.78,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00308",
+  "description": "Housewares item 308",
+  "category": "Housewares",
+  "unit_cost": 6.47,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00309",
+  "description": "Paint item 309",
+  "category": "Paint",
+  "unit_cost": 24.6,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00310",
+  "description": "Hardware item 310",
+  "category": "Hardware",
+  "unit_cost": 38.98,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00311",
+  "description": "Janitorial item 311",
+  "category": "Janitorial",
+  "unit_cost": 39.02,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00312",
+  "description": "Seasonal item 312",
+  "category": "Seasonal",
+  "unit_cost": 44.22,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00313",
+  "description": "Hardware item 313",
+  "category": "Hardware",
+  "unit_cost": 3.4,
+  "case_pack": 24,
+  "is_active": false
+ },
+ {
+  "item_id": "I00314",
+  "description": "Plumbing item 314",
+  "category": "Plumbing",
+  "unit_cost": 14.87,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00315",
+  "description": "Fasteners item 315",
+  "category": "Fasteners",
+  "unit_cost": 1.53,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00316",
+  "description": "Electrical item 316",
+  "category": "Electrical",
+  "unit_cost": 9.22,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00317",
+  "description": "Seasonal item 317",
+  "category": "Seasonal",
+  "unit_cost": 39.14,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00318",
+  "description": "Plumbing item 318",
+  "category": "Plumbing",
+  "unit_cost": 30.91,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00319",
+  "description": "Hardware item 319",
+  "category": "Hardware",
+  "unit_cost": 59.65,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00320",
+  "description": "Hardware item 320",
+  "category": "Hardware",
+  "unit_cost": 23.01,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00321",
+  "description": "Housewares item 321",
+  "category": "Housewares",
+  "unit_cost": 5.56,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00322",
+  "description": "Fasteners item 322",
+  "category": "Fasteners",
+  "unit_cost": 16.28,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00323",
+  "description": "Paint item 323",
+  "category": "Paint",
+  "unit_cost": 42.93,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00324",
+  "description": "Lawn & Garden item 324",
+  "category": "Lawn & Garden",
+  "unit_cost": 41.4,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00325",
+  "description": "Paint item 325",
+  "category": "Paint",
+  "unit_cost": 38.81,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00326",
+  "description": "Seasonal item 326",
+  "category": "Seasonal",
+  "unit_cost": 1.7,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00327",
+  "description": "Electrical item 327",
+  "category": "Electrical",
+  "unit_cost": 56.73,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00328",
+  "description": "Lawn & Garden item 328",
+  "category": "Lawn & Garden",
+  "unit_cost": 20.25,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00329",
+  "description": "Seasonal item 329",
+  "category": "Seasonal",
+  "unit_cost": 28.59,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00330",
+  "description": "Hardware item 330",
+  "category": "Hardware",
+  "unit_cost": 26.68,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00331",
+  "description": "Paint item 331",
+  "category": "Paint",
+  "unit_cost": 47.52,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00332",
+  "description": "Fasteners item 332",
+  "category": "Fasteners",
+  "unit_cost": 34.26,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00333",
+  "description": "Hardware item 333",
+  "category": "Hardware",
+  "unit_cost": 7.42,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00334",
+  "description": "Tools item 334",
+  "category": "Tools",
+  "unit_cost": 58.66,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00335",
+  "description": "Plumbing item 335",
+  "category": "Plumbing",
+  "unit_cost": 41.8,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00336",
+  "description": "Hardware item 336",
+  "category": "Hardware",
+  "unit_cost": 4.69,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00337",
+  "description": "Electrical item 337",
+  "category": "Electrical",
+  "unit_cost": 49.2,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00338",
+  "description": "Fasteners item 338",
+  "category": "Fasteners",
+  "unit_cost": 52.88,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00339",
+  "description": "Electrical item 339",
+  "category": "Electrical",
+  "unit_cost": 12.83,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00340",
+  "description": "Fasteners item 340",
+  "category": "Fasteners",
+  "unit_cost": 49.64,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00341",
+  "description": "Plumbing item 341",
+  "category": "Plumbing",
+  "unit_cost": 6.59,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00342",
+  "description": "Tools item 342",
+  "category": "Tools",
+  "unit_cost": 25.89,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00343",
+  "description": "Paint item 343",
+  "category": "Paint",
+  "unit_cost": 3.67,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00344",
+  "description": "Janitorial item 344",
+  "category": "Janitorial",
+  "unit_cost": 30.62,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00345",
+  "description": "Hardware item 345",
+  "category": "Hardware",
+  "unit_cost": 47.51,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00346",
+  "description": "Fasteners item 346",
+  "category": "Fasteners",
+  "unit_cost": 21.33,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00347",
+  "description": "Electrical item 347",
+  "category": "Electrical",
+  "unit_cost": 43.09,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00348",
+  "description": "Paint item 348",
+  "category": "Paint",
+  "unit_cost": 10.89,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00349",
+  "description": "Paint item 349",
+  "category": "Paint",
+  "unit_cost": 45.92,
+  "case_pack": 1,
+  "is_active": false
+ },
+ {
+  "item_id": "I00350",
+  "description": "Housewares item 350",
+  "category": "Housewares",
+  "unit_cost": 6.46,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00351",
+  "description": "Janitorial item 351",
+  "category": "Janitorial",
+  "unit_cost": 21.35,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00352",
+  "description": "Plumbing item 352",
+  "category": "Plumbing",
+  "unit_cost": 17.6,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00353",
+  "description": "Electrical item 353",
+  "category": "Electrical",
+  "unit_cost": 30.3,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00354",
+  "description": "Fasteners item 354",
+  "category": "Fasteners",
+  "unit_cost": 29.83,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00355",
+  "description": "Tools item 355",
+  "category": "Tools",
+  "unit_cost": 21.85,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00356",
+  "description": "Fasteners item 356",
+  "category": "Fasteners",
+  "unit_cost": 25.79,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00357",
+  "description": "Paint item 357",
+  "category": "Paint",
+  "unit_cost": 16.38,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00358",
+  "description": "Lawn & Garden item 358",
+  "category": "Lawn & Garden",
+  "unit_cost": 58.96,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00359",
+  "description": "Plumbing item 359",
+  "category": "Plumbing",
+  "unit_cost": 32.27,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00360",
+  "description": "Tools item 360",
+  "category": "Tools",
+  "unit_cost": 35.23,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00361",
+  "description": "Housewares item 361",
+  "category": "Housewares",
+  "unit_cost": 40.0,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00362",
+  "description": "Housewares item 362",
+  "category": "Housewares",
+  "unit_cost": 41.59,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00363",
+  "description": "Plumbing item 363",
+  "category": "Plumbing",
+  "unit_cost": 20.58,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00364",
+  "description": "Paint item 364",
+  "category": "Paint",
+  "unit_cost": 18.65,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00365",
+  "description": "Plumbing item 365",
+  "category": "Plumbing",
+  "unit_cost": 58.51,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00366",
+  "description": "Tools item 366",
+  "category": "Tools",
+  "unit_cost": 10.33,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00367",
+  "description": "Paint item 367",
+  "category": "Paint",
+  "unit_cost": 58.53,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00368",
+  "description": "Fasteners item 368",
+  "category": "Fasteners",
+  "unit_cost": 12.37,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00369",
+  "description": "Paint item 369",
+  "category": "Paint",
+  "unit_cost": 44.21,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00370",
+  "description": "Fasteners item 370",
+  "category": "Fasteners",
+  "unit_cost": 38.57,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00371",
+  "description": "Lawn & Garden item 371",
+  "category": "Lawn & Garden",
+  "unit_cost": 28.26,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00372",
+  "description": "Lawn & Garden item 372",
+  "category": "Lawn & Garden",
+  "unit_cost": 41.85,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00373",
+  "description": "Paint item 373",
+  "category": "Paint",
+  "unit_cost": 28.23,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00374",
+  "description": "Lawn & Garden item 374",
+  "category": "Lawn & Garden",
+  "unit_cost": 1.13,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00375",
+  "description": "Lawn & Garden item 375",
+  "category": "Lawn & Garden",
+  "unit_cost": 42.31,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00376",
+  "description": "Lawn & Garden item 376",
+  "category": "Lawn & Garden",
+  "unit_cost": 50.88,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00377",
+  "description": "Plumbing item 377",
+  "category": "Plumbing",
+  "unit_cost": 38.78,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00378",
+  "description": "Paint item 378",
+  "category": "Paint",
+  "unit_cost": 37.99,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00379",
+  "description": "Electrical item 379",
+  "category": "Electrical",
+  "unit_cost": 47.12,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00380",
+  "description": "Lawn & Garden item 380",
+  "category": "Lawn & Garden",
+  "unit_cost": 29.38,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00381",
+  "description": "Lawn & Garden item 381",
+  "category": "Lawn & Garden",
+  "unit_cost": 31.48,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00382",
+  "description": "Tools item 382",
+  "category": "Tools",
+  "unit_cost": 46.87,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00383",
+  "description": "Fasteners item 383",
+  "category": "Fasteners",
+  "unit_cost": 3.06,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00384",
+  "description": "Electrical item 384",
+  "category": "Electrical",
+  "unit_cost": 31.54,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00385",
+  "description": "Housewares item 385",
+  "category": "Housewares",
+  "unit_cost": 32.83,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00386",
+  "description": "Tools item 386",
+  "category": "Tools",
+  "unit_cost": 31.68,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00387",
+  "description": "Housewares item 387",
+  "category": "Housewares",
+  "unit_cost": 13.24,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00388",
+  "description": "Fasteners item 388",
+  "category": "Fasteners",
+  "unit_cost": 43.96,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00389",
+  "description": "Hardware item 389",
+  "category": "Hardware",
+  "unit_cost": 15.75,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00390",
+  "description": "Hardware item 390",
+  "category": "Hardware",
+  "unit_cost": 5.25,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00391",
+  "description": "Tools item 391",
+  "category": "Tools",
+  "unit_cost": 35.15,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00392",
+  "description": "Lawn & Garden item 392",
+  "category": "Lawn & Garden",
+  "unit_cost": 56.44,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00393",
+  "description": "Lawn & Garden item 393",
+  "category": "Lawn & Garden",
+  "unit_cost": 28.16,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00394",
+  "description": "Fasteners item 394",
+  "category": "Fasteners",
+  "unit_cost": 48.73,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00395",
+  "description": "Seasonal item 395",
+  "category": "Seasonal",
+  "unit_cost": 43.47,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00396",
+  "description": "Lawn & Garden item 396",
+  "category": "Lawn & Garden",
+  "unit_cost": 28.51,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00397",
+  "description": "Plumbing item 397",
+  "category": "Plumbing",
+  "unit_cost": 46.97,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00398",
+  "description": "Electrical item 398",
+  "category": "Electrical",
+  "unit_cost": 16.63,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00399",
+  "description": "Lawn & Garden item 399",
+  "category": "Lawn & Garden",
+  "unit_cost": 40.99,
+  "case_pack": 12,
+  "is_active": false
+ },
+ {
+  "item_id": "I00400",
+  "description": "Paint item 400",
+  "category": "Paint",
+  "unit_cost": 21.99,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00401",
+  "description": "Housewares item 401",
+  "category": "Housewares",
+  "unit_cost": 26.17,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00402",
+  "description": "Tools item 402",
+  "category": "Tools",
+  "unit_cost": 9.84,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00403",
+  "description": "Hardware item 403",
+  "category": "Hardware",
+  "unit_cost": 5.85,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00404",
+  "description": "Plumbing item 404",
+  "category": "Plumbing",
+  "unit_cost": 32.21,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00405",
+  "description": "Hardware item 405",
+  "category": "Hardware",
+  "unit_cost": 39.71,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00406",
+  "description": "Paint item 406",
+  "category": "Paint",
+  "unit_cost": 15.6,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00407",
+  "description": "Electrical item 407",
+  "category": "Electrical",
+  "unit_cost": 11.79,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00408",
+  "description": "Plumbing item 408",
+  "category": "Plumbing",
+  "unit_cost": 13.15,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00409",
+  "description": "Plumbing item 409",
+  "category": "Plumbing",
+  "unit_cost": 36.88,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00410",
+  "description": "Fasteners item 410",
+  "category": "Fasteners",
+  "unit_cost": 40.37,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00411",
+  "description": "Paint item 411",
+  "category": "Paint",
+  "unit_cost": 12.48,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00412",
+  "description": "Housewares item 412",
+  "category": "Housewares",
+  "unit_cost": 40.54,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00413",
+  "description": "Paint item 413",
+  "category": "Paint",
+  "unit_cost": 25.61,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00414",
+  "description": "Seasonal item 414",
+  "category": "Seasonal",
+  "unit_cost": 4.26,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00415",
+  "description": "Housewares item 415",
+  "category": "Housewares",
+  "unit_cost": 15.4,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00416",
+  "description": "Hardware item 416",
+  "category": "Hardware",
+  "unit_cost": 10.29,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00417",
+  "description": "Janitorial item 417",
+  "category": "Janitorial",
+  "unit_cost": 30.26,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00418",
+  "description": "Tools item 418",
+  "category": "Tools",
+  "unit_cost": 26.01,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00419",
+  "description": "Tools item 419",
+  "category": "Tools",
+  "unit_cost": 38.46,
+  "case_pack": 1,
+  "is_active": false
+ },
+ {
+  "item_id": "I00420",
+  "description": "Hardware item 420",
+  "category": "Hardware",
+  "unit_cost": 41.21,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00421",
+  "description": "Fasteners item 421",
+  "category": "Fasteners",
+  "unit_cost": 31.03,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00422",
+  "description": "Plumbing item 422",
+  "category": "Plumbing",
+  "unit_cost": 2.81,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00423",
+  "description": "Tools item 423",
+  "category": "Tools",
+  "unit_cost": 6.39,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00424",
+  "description": "Seasonal item 424",
+  "category": "Seasonal",
+  "unit_cost": 33.6,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00425",
+  "description": "Tools item 425",
+  "category": "Tools",
+  "unit_cost": 25.81,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00426",
+  "description": "Paint item 426",
+  "category": "Paint",
+  "unit_cost": 18.14,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00427",
+  "description": "Seasonal item 427",
+  "category": "Seasonal",
+  "unit_cost": 59.07,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00428",
+  "description": "Electrical item 428",
+  "category": "Electrical",
+  "unit_cost": 39.55,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00429",
+  "description": "Tools item 429",
+  "category": "Tools",
+  "unit_cost": 43.02,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00430",
+  "description": "Fasteners item 430",
+  "category": "Fasteners",
+  "unit_cost": 47.23,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00431",
+  "description": "Seasonal item 431",
+  "category": "Seasonal",
+  "unit_cost": 53.23,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00432",
+  "description": "Lawn & Garden item 432",
+  "category": "Lawn & Garden",
+  "unit_cost": 18.58,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00433",
+  "description": "Housewares item 433",
+  "category": "Housewares",
+  "unit_cost": 36.83,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00434",
+  "description": "Seasonal item 434",
+  "category": "Seasonal",
+  "unit_cost": 37.02,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00435",
+  "description": "Janitorial item 435",
+  "category": "Janitorial",
+  "unit_cost": 52.68,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00436",
+  "description": "Housewares item 436",
+  "category": "Housewares",
+  "unit_cost": 37.82,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00437",
+  "description": "Plumbing item 437",
+  "category": "Plumbing",
+  "unit_cost": 52.26,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00438",
+  "description": "Hardware item 438",
+  "category": "Hardware",
+  "unit_cost": 22.64,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00439",
+  "description": "Seasonal item 439",
+  "category": "Seasonal",
+  "unit_cost": 42.84,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00440",
+  "description": "Hardware item 440",
+  "category": "Hardware",
+  "unit_cost": 19.65,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00441",
+  "description": "Janitorial item 441",
+  "category": "Janitorial",
+  "unit_cost": 56.08,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00442",
+  "description": "Seasonal item 442",
+  "category": "Seasonal",
+  "unit_cost": 3.13,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00443",
+  "description": "Lawn & Garden item 443",
+  "category": "Lawn & Garden",
+  "unit_cost": 34.86,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00444",
+  "description": "Hardware item 444",
+  "category": "Hardware",
+  "unit_cost": 41.05,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00445",
+  "description": "Plumbing item 445",
+  "category": "Plumbing",
+  "unit_cost": 28.95,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00446",
+  "description": "Fasteners item 446",
+  "category": "Fasteners",
+  "unit_cost": 38.95,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00447",
+  "description": "Hardware item 447",
+  "category": "Hardware",
+  "unit_cost": 26.08,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00448",
+  "description": "Fasteners item 448",
+  "category": "Fasteners",
+  "unit_cost": 59.21,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00449",
+  "description": "Fasteners item 449",
+  "category": "Fasteners",
+  "unit_cost": 8.43,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00450",
+  "description": "Janitorial item 450",
+  "category": "Janitorial",
+  "unit_cost": 15.14,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00451",
+  "description": "Tools item 451",
+  "category": "Tools",
+  "unit_cost": 46.62,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00452",
+  "description": "Fasteners item 452",
+  "category": "Fasteners",
+  "unit_cost": 18.15,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00453",
+  "description": "Housewares item 453",
+  "category": "Housewares",
+  "unit_cost": 40.44,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00454",
+  "description": "Hardware item 454",
+  "category": "Hardware",
+  "unit_cost": 43.26,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00455",
+  "description": "Janitorial item 455",
+  "category": "Janitorial",
+  "unit_cost": 5.52,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00456",
+  "description": "Janitorial item 456",
+  "category": "Janitorial",
+  "unit_cost": 10.63,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00457",
+  "description": "Tools item 457",
+  "category": "Tools",
+  "unit_cost": 22.56,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00458",
+  "description": "Housewares item 458",
+  "category": "Housewares",
+  "unit_cost": 40.87,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00459",
+  "description": "Fasteners item 459",
+  "category": "Fasteners",
+  "unit_cost": 22.31,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00460",
+  "description": "Lawn & Garden item 460",
+  "category": "Lawn & Garden",
+  "unit_cost": 29.04,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00461",
+  "description": "Janitorial item 461",
+  "category": "Janitorial",
+  "unit_cost": 20.57,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00462",
+  "description": "Janitorial item 462",
+  "category": "Janitorial",
+  "unit_cost": 20.46,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00463",
+  "description": "Hardware item 463",
+  "category": "Hardware",
+  "unit_cost": 50.01,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00464",
+  "description": "Janitorial item 464",
+  "category": "Janitorial",
+  "unit_cost": 26.17,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00465",
+  "description": "Lawn & Garden item 465",
+  "category": "Lawn & Garden",
+  "unit_cost": 36.43,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00466",
+  "description": "Paint item 466",
+  "category": "Paint",
+  "unit_cost": 41.56,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00467",
+  "description": "Lawn & Garden item 467",
+  "category": "Lawn & Garden",
+  "unit_cost": 10.11,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00468",
+  "description": "Plumbing item 468",
+  "category": "Plumbing",
+  "unit_cost": 48.86,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00469",
+  "description": "Seasonal item 469",
+  "category": "Seasonal",
+  "unit_cost": 41.33,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00470",
+  "description": "Fasteners item 470",
+  "category": "Fasteners",
+  "unit_cost": 32.77,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00471",
+  "description": "Electrical item 471",
+  "category": "Electrical",
+  "unit_cost": 47.43,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00472",
+  "description": "Hardware item 472",
+  "category": "Hardware",
+  "unit_cost": 40.92,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00473",
+  "description": "Paint item 473",
+  "category": "Paint",
+  "unit_cost": 35.51,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00474",
+  "description": "Housewares item 474",
+  "category": "Housewares",
+  "unit_cost": 32.8,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00475",
+  "description": "Fasteners item 475",
+  "category": "Fasteners",
+  "unit_cost": 14.59,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00476",
+  "description": "Paint item 476",
+  "category": "Paint",
+  "unit_cost": 53.2,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00477",
+  "description": "Seasonal item 477",
+  "category": "Seasonal",
+  "unit_cost": 35.69,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00478",
+  "description": "Fasteners item 478",
+  "category": "Fasteners",
+  "unit_cost": 11.5,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00479",
+  "description": "Janitorial item 479",
+  "category": "Janitorial",
+  "unit_cost": 22.05,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00480",
+  "description": "Electrical item 480",
+  "category": "Electrical",
+  "unit_cost": 3.44,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00481",
+  "description": "Fasteners item 481",
+  "category": "Fasteners",
+  "unit_cost": 22.8,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00482",
+  "description": "Plumbing item 482",
+  "category": "Plumbing",
+  "unit_cost": 19.49,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00483",
+  "description": "Seasonal item 483",
+  "category": "Seasonal",
+  "unit_cost": 36.74,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00484",
+  "description": "Janitorial item 484",
+  "category": "Janitorial",
+  "unit_cost": 29.59,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00485",
+  "description": "Paint item 485",
+  "category": "Paint",
+  "unit_cost": 26.02,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00486",
+  "description": "Janitorial item 486",
+  "category": "Janitorial",
+  "unit_cost": 57.84,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00487",
+  "description": "Tools item 487",
+  "category": "Tools",
+  "unit_cost": 12.7,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00488",
+  "description": "Hardware item 488",
+  "category": "Hardware",
+  "unit_cost": 3.82,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00489",
+  "description": "Housewares item 489",
+  "category": "Housewares",
+  "unit_cost": 29.62,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00490",
+  "description": "Lawn & Garden item 490",
+  "category": "Lawn & Garden",
+  "unit_cost": 55.39,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00491",
+  "description": "Janitorial item 491",
+  "category": "Janitorial",
+  "unit_cost": 14.61,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00492",
+  "description": "Seasonal item 492",
+  "category": "Seasonal",
+  "unit_cost": 24.07,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00493",
+  "description": "Tools item 493",
+  "category": "Tools",
+  "unit_cost": 57.97,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00494",
+  "description": "Paint item 494",
+  "category": "Paint",
+  "unit_cost": 56.52,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00495",
+  "description": "Hardware item 495",
+  "category": "Hardware",
+  "unit_cost": 50.36,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00496",
+  "description": "Seasonal item 496",
+  "category": "Seasonal",
+  "unit_cost": 42.81,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00497",
+  "description": "Plumbing item 497",
+  "category": "Plumbing",
+  "unit_cost": 19.61,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00498",
+  "description": "Paint item 498",
+  "category": "Paint",
+  "unit_cost": 35.72,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00499",
+  "description": "Fasteners item 499",
+  "category": "Fasteners",
+  "unit_cost": 28.67,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00500",
+  "description": "Fasteners item 500",
+  "category": "Fasteners",
+  "unit_cost": 23.0,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00501",
+  "description": "Electrical item 501",
+  "category": "Electrical",
+  "unit_cost": 48.61,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00502",
+  "description": "Electrical item 502",
+  "category": "Electrical",
+  "unit_cost": 48.09,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00503",
+  "description": "Electrical item 503",
+  "category": "Electrical",
+  "unit_cost": 5.4,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00504",
+  "description": "Plumbing item 504",
+  "category": "Plumbing",
+  "unit_cost": 46.88,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00505",
+  "description": "Lawn & Garden item 505",
+  "category": "Lawn & Garden",
+  "unit_cost": 50.66,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00506",
+  "description": "Tools item 506",
+  "category": "Tools",
+  "unit_cost": 19.9,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00507",
+  "description": "Tools item 507",
+  "category": "Tools",
+  "unit_cost": 9.25,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00508",
+  "description": "Plumbing item 508",
+  "category": "Plumbing",
+  "unit_cost": 43.05,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00509",
+  "description": "Housewares item 509",
+  "category": "Housewares",
+  "unit_cost": 52.35,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00510",
+  "description": "Electrical item 510",
+  "category": "Electrical",
+  "unit_cost": 10.02,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00511",
+  "description": "Paint item 511",
+  "category": "Paint",
+  "unit_cost": 20.6,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00512",
+  "description": "Fasteners item 512",
+  "category": "Fasteners",
+  "unit_cost": 19.63,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00513",
+  "description": "Seasonal item 513",
+  "category": "Seasonal",
+  "unit_cost": 4.17,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00514",
+  "description": "Paint item 514",
+  "category": "Paint",
+  "unit_cost": 7.86,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00515",
+  "description": "Lawn & Garden item 515",
+  "category": "Lawn & Garden",
+  "unit_cost": 59.47,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00516",
+  "description": "Fasteners item 516",
+  "category": "Fasteners",
+  "unit_cost": 23.9,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00517",
+  "description": "Hardware item 517",
+  "category": "Hardware",
+  "unit_cost": 50.07,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00518",
+  "description": "Hardware item 518",
+  "category": "Hardware",
+  "unit_cost": 26.97,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00519",
+  "description": "Plumbing item 519",
+  "category": "Plumbing",
+  "unit_cost": 27.03,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00520",
+  "description": "Tools item 520",
+  "category": "Tools",
+  "unit_cost": 26.57,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00521",
+  "description": "Janitorial item 521",
+  "category": "Janitorial",
+  "unit_cost": 11.5,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00522",
+  "description": "Electrical item 522",
+  "category": "Electrical",
+  "unit_cost": 42.93,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00523",
+  "description": "Fasteners item 523",
+  "category": "Fasteners",
+  "unit_cost": 53.45,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00524",
+  "description": "Plumbing item 524",
+  "category": "Plumbing",
+  "unit_cost": 13.0,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00525",
+  "description": "Electrical item 525",
+  "category": "Electrical",
+  "unit_cost": 35.31,
+  "case_pack": 4,
+  "is_active": false
+ },
+ {
+  "item_id": "I00526",
+  "description": "Seasonal item 526",
+  "category": "Seasonal",
+  "unit_cost": 24.96,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00527",
+  "description": "Tools item 527",
+  "category": "Tools",
+  "unit_cost": 20.64,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00528",
+  "description": "Lawn & Garden item 528",
+  "category": "Lawn & Garden",
+  "unit_cost": 54.68,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00529",
+  "description": "Paint item 529",
+  "category": "Paint",
+  "unit_cost": 15.5,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00530",
+  "description": "Tools item 530",
+  "category": "Tools",
+  "unit_cost": 2.97,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00531",
+  "description": "Hardware item 531",
+  "category": "Hardware",
+  "unit_cost": 21.88,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00532",
+  "description": "Fasteners item 532",
+  "category": "Fasteners",
+  "unit_cost": 7.95,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00533",
+  "description": "Tools item 533",
+  "category": "Tools",
+  "unit_cost": 46.92,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00534",
+  "description": "Hardware item 534",
+  "category": "Hardware",
+  "unit_cost": 18.06,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00535",
+  "description": "Housewares item 535",
+  "category": "Housewares",
+  "unit_cost": 27.23,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00536",
+  "description": "Seasonal item 536",
+  "category": "Seasonal",
+  "unit_cost": 8.75,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00537",
+  "description": "Electrical item 537",
+  "category": "Electrical",
+  "unit_cost": 37.45,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00538",
+  "description": "Paint item 538",
+  "category": "Paint",
+  "unit_cost": 33.68,
+  "case_pack": 1,
+  "is_active": false
+ },
+ {
+  "item_id": "I00539",
+  "description": "Electrical item 539",
+  "category": "Electrical",
+  "unit_cost": 16.28,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00540",
+  "description": "Housewares item 540",
+  "category": "Housewares",
+  "unit_cost": 31.76,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00541",
+  "description": "Fasteners item 541",
+  "category": "Fasteners",
+  "unit_cost": 43.25,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00542",
+  "description": "Housewares item 542",
+  "category": "Housewares",
+  "unit_cost": 30.02,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00543",
+  "description": "Fasteners item 543",
+  "category": "Fasteners",
+  "unit_cost": 8.02,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00544",
+  "description": "Seasonal item 544",
+  "category": "Seasonal",
+  "unit_cost": 35.84,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00545",
+  "description": "Janitorial item 545",
+  "category": "Janitorial",
+  "unit_cost": 28.15,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00546",
+  "description": "Hardware item 546",
+  "category": "Hardware",
+  "unit_cost": 56.3,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00547",
+  "description": "Janitorial item 547",
+  "category": "Janitorial",
+  "unit_cost": 50.51,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00548",
+  "description": "Hardware item 548",
+  "category": "Hardware",
+  "unit_cost": 46.79,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00549",
+  "description": "Tools item 549",
+  "category": "Tools",
+  "unit_cost": 43.16,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00550",
+  "description": "Tools item 550",
+  "category": "Tools",
+  "unit_cost": 49.05,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00551",
+  "description": "Seasonal item 551",
+  "category": "Seasonal",
+  "unit_cost": 9.48,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00552",
+  "description": "Lawn & Garden item 552",
+  "category": "Lawn & Garden",
+  "unit_cost": 40.06,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00553",
+  "description": "Seasonal item 553",
+  "category": "Seasonal",
+  "unit_cost": 11.9,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00554",
+  "description": "Seasonal item 554",
+  "category": "Seasonal",
+  "unit_cost": 40.41,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00555",
+  "description": "Lawn & Garden item 555",
+  "category": "Lawn & Garden",
+  "unit_cost": 46.77,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00556",
+  "description": "Hardware item 556",
+  "category": "Hardware",
+  "unit_cost": 2.83,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00557",
+  "description": "Janitorial item 557",
+  "category": "Janitorial",
+  "unit_cost": 16.99,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00558",
+  "description": "Hardware item 558",
+  "category": "Hardware",
+  "unit_cost": 37.58,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00559",
+  "description": "Hardware item 559",
+  "category": "Hardware",
+  "unit_cost": 26.47,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00560",
+  "description": "Paint item 560",
+  "category": "Paint",
+  "unit_cost": 21.38,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00561",
+  "description": "Janitorial item 561",
+  "category": "Janitorial",
+  "unit_cost": 57.58,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00562",
+  "description": "Fasteners item 562",
+  "category": "Fasteners",
+  "unit_cost": 28.41,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00563",
+  "description": "Housewares item 563",
+  "category": "Housewares",
+  "unit_cost": 8.14,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00564",
+  "description": "Lawn & Garden item 564",
+  "category": "Lawn & Garden",
+  "unit_cost": 34.98,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00565",
+  "description": "Fasteners item 565",
+  "category": "Fasteners",
+  "unit_cost": 44.63,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00566",
+  "description": "Janitorial item 566",
+  "category": "Janitorial",
+  "unit_cost": 41.93,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00567",
+  "description": "Electrical item 567",
+  "category": "Electrical",
+  "unit_cost": 33.28,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00568",
+  "description": "Seasonal item 568",
+  "category": "Seasonal",
+  "unit_cost": 18.78,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00569",
+  "description": "Paint item 569",
+  "category": "Paint",
+  "unit_cost": 2.63,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00570",
+  "description": "Seasonal item 570",
+  "category": "Seasonal",
+  "unit_cost": 33.12,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00571",
+  "description": "Tools item 571",
+  "category": "Tools",
+  "unit_cost": 10.41,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00572",
+  "description": "Tools item 572",
+  "category": "Tools",
+  "unit_cost": 29.89,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00573",
+  "description": "Electrical item 573",
+  "category": "Electrical",
+  "unit_cost": 18.29,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00574",
+  "description": "Fasteners item 574",
+  "category": "Fasteners",
+  "unit_cost": 36.67,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00575",
+  "description": "Hardware item 575",
+  "category": "Hardware",
+  "unit_cost": 31.41,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00576",
+  "description": "Fasteners item 576",
+  "category": "Fasteners",
+  "unit_cost": 31.64,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00577",
+  "description": "Tools item 577",
+  "category": "Tools",
+  "unit_cost": 9.11,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00578",
+  "description": "Paint item 578",
+  "category": "Paint",
+  "unit_cost": 49.41,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00579",
+  "description": "Housewares item 579",
+  "category": "Housewares",
+  "unit_cost": 16.71,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00580",
+  "description": "Fasteners item 580",
+  "category": "Fasteners",
+  "unit_cost": 1.06,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00581",
+  "description": "Housewares item 581",
+  "category": "Housewares",
+  "unit_cost": 24.33,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00582",
+  "description": "Paint item 582",
+  "category": "Paint",
+  "unit_cost": 52.47,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00583",
+  "description": "Housewares item 583",
+  "category": "Housewares",
+  "unit_cost": 41.8,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00584",
+  "description": "Paint item 584",
+  "category": "Paint",
+  "unit_cost": 21.69,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00585",
+  "description": "Lawn & Garden item 585",
+  "category": "Lawn & Garden",
+  "unit_cost": 39.17,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00586",
+  "description": "Housewares item 586",
+  "category": "Housewares",
+  "unit_cost": 23.34,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00587",
+  "description": "Paint item 587",
+  "category": "Paint",
+  "unit_cost": 48.33,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00588",
+  "description": "Janitorial item 588",
+  "category": "Janitorial",
+  "unit_cost": 14.53,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00589",
+  "description": "Janitorial item 589",
+  "category": "Janitorial",
+  "unit_cost": 50.42,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00590",
+  "description": "Lawn & Garden item 590",
+  "category": "Lawn & Garden",
+  "unit_cost": 53.56,
+  "case_pack": 1,
+  "is_active": false
+ },
+ {
+  "item_id": "I00591",
+  "description": "Paint item 591",
+  "category": "Paint",
+  "unit_cost": 34.24,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00592",
+  "description": "Seasonal item 592",
+  "category": "Seasonal",
+  "unit_cost": 46.59,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00593",
+  "description": "Lawn & Garden item 593",
+  "category": "Lawn & Garden",
+  "unit_cost": 31.43,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00594",
+  "description": "Lawn & Garden item 594",
+  "category": "Lawn & Garden",
+  "unit_cost": 23.86,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00595",
+  "description": "Tools item 595",
+  "category": "Tools",
+  "unit_cost": 27.62,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00596",
+  "description": "Seasonal item 596",
+  "category": "Seasonal",
+  "unit_cost": 14.37,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00597",
+  "description": "Lawn & Garden item 597",
+  "category": "Lawn & Garden",
+  "unit_cost": 39.19,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00598",
+  "description": "Electrical item 598",
+  "category": "Electrical",
+  "unit_cost": 57.9,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00599",
+  "description": "Janitorial item 599",
+  "category": "Janitorial",
+  "unit_cost": 54.03,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00600",
+  "description": "Seasonal item 600",
+  "category": "Seasonal",
+  "unit_cost": 44.99,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00601",
+  "description": "Tools item 601",
+  "category": "Tools",
+  "unit_cost": 22.51,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00602",
+  "description": "Seasonal item 602",
+  "category": "Seasonal",
+  "unit_cost": 11.19,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00603",
+  "description": "Seasonal item 603",
+  "category": "Seasonal",
+  "unit_cost": 53.38,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00604",
+  "description": "Seasonal item 604",
+  "category": "Seasonal",
+  "unit_cost": 17.96,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00605",
+  "description": "Electrical item 605",
+  "category": "Electrical",
+  "unit_cost": 25.21,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00606",
+  "description": "Janitorial item 606",
+  "category": "Janitorial",
+  "unit_cost": 7.11,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00607",
+  "description": "Hardware item 607",
+  "category": "Hardware",
+  "unit_cost": 41.75,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00608",
+  "description": "Paint item 608",
+  "category": "Paint",
+  "unit_cost": 42.87,
+  "case_pack": 24,
+  "is_active": false
+ },
+ {
+  "item_id": "I00609",
+  "description": "Paint item 609",
+  "category": "Paint",
+  "unit_cost": 24.34,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00610",
+  "description": "Hardware item 610",
+  "category": "Hardware",
+  "unit_cost": 12.44,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00611",
+  "description": "Janitorial item 611",
+  "category": "Janitorial",
+  "unit_cost": 16.55,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00612",
+  "description": "Plumbing item 612",
+  "category": "Plumbing",
+  "unit_cost": 34.81,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00613",
+  "description": "Plumbing item 613",
+  "category": "Plumbing",
+  "unit_cost": 10.08,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00614",
+  "description": "Fasteners item 614",
+  "category": "Fasteners",
+  "unit_cost": 5.31,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00615",
+  "description": "Housewares item 615",
+  "category": "Housewares",
+  "unit_cost": 37.09,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00616",
+  "description": "Janitorial item 616",
+  "category": "Janitorial",
+  "unit_cost": 19.91,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00617",
+  "description": "Plumbing item 617",
+  "category": "Plumbing",
+  "unit_cost": 2.75,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00618",
+  "description": "Janitorial item 618",
+  "category": "Janitorial",
+  "unit_cost": 4.53,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00619",
+  "description": "Lawn & Garden item 619",
+  "category": "Lawn & Garden",
+  "unit_cost": 1.96,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00620",
+  "description": "Janitorial item 620",
+  "category": "Janitorial",
+  "unit_cost": 46.03,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00621",
+  "description": "Janitorial item 621",
+  "category": "Janitorial",
+  "unit_cost": 14.91,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00622",
+  "description": "Janitorial item 622",
+  "category": "Janitorial",
+  "unit_cost": 51.4,
+  "case_pack": 6,
+  "is_active": false
+ },
+ {
+  "item_id": "I00623",
+  "description": "Housewares item 623",
+  "category": "Housewares",
+  "unit_cost": 18.78,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00624",
+  "description": "Housewares item 624",
+  "category": "Housewares",
+  "unit_cost": 58.79,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00625",
+  "description": "Lawn & Garden item 625",
+  "category": "Lawn & Garden",
+  "unit_cost": 40.75,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00626",
+  "description": "Paint item 626",
+  "category": "Paint",
+  "unit_cost": 24.4,
+  "case_pack": 12,
+  "is_active": false
+ },
+ {
+  "item_id": "I00627",
+  "description": "Electrical item 627",
+  "category": "Electrical",
+  "unit_cost": 5.98,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00628",
+  "description": "Plumbing item 628",
+  "category": "Plumbing",
+  "unit_cost": 1.25,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00629",
+  "description": "Tools item 629",
+  "category": "Tools",
+  "unit_cost": 7.6,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00630",
+  "description": "Tools item 630",
+  "category": "Tools",
+  "unit_cost": 24.67,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00631",
+  "description": "Lawn & Garden item 631",
+  "category": "Lawn & Garden",
+  "unit_cost": 49.69,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00632",
+  "description": "Lawn & Garden item 632",
+  "category": "Lawn & Garden",
+  "unit_cost": 12.12,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00633",
+  "description": "Lawn & Garden item 633",
+  "category": "Lawn & Garden",
+  "unit_cost": 2.87,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00634",
+  "description": "Plumbing item 634",
+  "category": "Plumbing",
+  "unit_cost": 15.11,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00635",
+  "description": "Paint item 635",
+  "category": "Paint",
+  "unit_cost": 33.06,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00636",
+  "description": "Housewares item 636",
+  "category": "Housewares",
+  "unit_cost": 50.31,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00637",
+  "description": "Tools item 637",
+  "category": "Tools",
+  "unit_cost": 13.62,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00638",
+  "description": "Janitorial item 638",
+  "category": "Janitorial",
+  "unit_cost": 13.12,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00639",
+  "description": "Electrical item 639",
+  "category": "Electrical",
+  "unit_cost": 51.62,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00640",
+  "description": "Paint item 640",
+  "category": "Paint",
+  "unit_cost": 36.08,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00641",
+  "description": "Tools item 641",
+  "category": "Tools",
+  "unit_cost": 32.45,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00642",
+  "description": "Electrical item 642",
+  "category": "Electrical",
+  "unit_cost": 8.23,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00643",
+  "description": "Fasteners item 643",
+  "category": "Fasteners",
+  "unit_cost": 32.92,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00644",
+  "description": "Lawn & Garden item 644",
+  "category": "Lawn & Garden",
+  "unit_cost": 2.5,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00645",
+  "description": "Hardware item 645",
+  "category": "Hardware",
+  "unit_cost": 23.88,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00646",
+  "description": "Electrical item 646",
+  "category": "Electrical",
+  "unit_cost": 19.81,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00647",
+  "description": "Tools item 647",
+  "category": "Tools",
+  "unit_cost": 48.47,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00648",
+  "description": "Paint item 648",
+  "category": "Paint",
+  "unit_cost": 6.01,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00649",
+  "description": "Lawn & Garden item 649",
+  "category": "Lawn & Garden",
+  "unit_cost": 17.52,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00650",
+  "description": "Housewares item 650",
+  "category": "Housewares",
+  "unit_cost": 46.68,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00651",
+  "description": "Plumbing item 651",
+  "category": "Plumbing",
+  "unit_cost": 2.55,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00652",
+  "description": "Hardware item 652",
+  "category": "Hardware",
+  "unit_cost": 39.82,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00653",
+  "description": "Lawn & Garden item 653",
+  "category": "Lawn & Garden",
+  "unit_cost": 21.65,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00654",
+  "description": "Fasteners item 654",
+  "category": "Fasteners",
+  "unit_cost": 16.84,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00655",
+  "description": "Hardware item 655",
+  "category": "Hardware",
+  "unit_cost": 24.76,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00656",
+  "description": "Electrical item 656",
+  "category": "Electrical",
+  "unit_cost": 45.61,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00657",
+  "description": "Hardware item 657",
+  "category": "Hardware",
+  "unit_cost": 33.5,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00658",
+  "description": "Electrical item 658",
+  "category": "Electrical",
+  "unit_cost": 34.55,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00659",
+  "description": "Lawn & Garden item 659",
+  "category": "Lawn & Garden",
+  "unit_cost": 40.47,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00660",
+  "description": "Hardware item 660",
+  "category": "Hardware",
+  "unit_cost": 7.42,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00661",
+  "description": "Janitorial item 661",
+  "category": "Janitorial",
+  "unit_cost": 36.76,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00662",
+  "description": "Fasteners item 662",
+  "category": "Fasteners",
+  "unit_cost": 3.0,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00663",
+  "description": "Tools item 663",
+  "category": "Tools",
+  "unit_cost": 45.17,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00664",
+  "description": "Lawn & Garden item 664",
+  "category": "Lawn & Garden",
+  "unit_cost": 59.89,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00665",
+  "description": "Paint item 665",
+  "category": "Paint",
+  "unit_cost": 32.02,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00666",
+  "description": "Lawn & Garden item 666",
+  "category": "Lawn & Garden",
+  "unit_cost": 27.0,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00667",
+  "description": "Housewares item 667",
+  "category": "Housewares",
+  "unit_cost": 30.91,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00668",
+  "description": "Seasonal item 668",
+  "category": "Seasonal",
+  "unit_cost": 50.92,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00669",
+  "description": "Electrical item 669",
+  "category": "Electrical",
+  "unit_cost": 3.39,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00670",
+  "description": "Seasonal item 670",
+  "category": "Seasonal",
+  "unit_cost": 10.49,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00671",
+  "description": "Electrical item 671",
+  "category": "Electrical",
+  "unit_cost": 57.85,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00672",
+  "description": "Lawn & Garden item 672",
+  "category": "Lawn & Garden",
+  "unit_cost": 6.28,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00673",
+  "description": "Housewares item 673",
+  "category": "Housewares",
+  "unit_cost": 40.48,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00674",
+  "description": "Hardware item 674",
+  "category": "Hardware",
+  "unit_cost": 31.31,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00675",
+  "description": "Tools item 675",
+  "category": "Tools",
+  "unit_cost": 42.12,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00676",
+  "description": "Plumbing item 676",
+  "category": "Plumbing",
+  "unit_cost": 35.58,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00677",
+  "description": "Fasteners item 677",
+  "category": "Fasteners",
+  "unit_cost": 33.26,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00678",
+  "description": "Plumbing item 678",
+  "category": "Plumbing",
+  "unit_cost": 36.24,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00679",
+  "description": "Lawn & Garden item 679",
+  "category": "Lawn & Garden",
+  "unit_cost": 50.01,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00680",
+  "description": "Hardware item 680",
+  "category": "Hardware",
+  "unit_cost": 22.14,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00681",
+  "description": "Paint item 681",
+  "category": "Paint",
+  "unit_cost": 18.79,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00682",
+  "description": "Housewares item 682",
+  "category": "Housewares",
+  "unit_cost": 57.8,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00683",
+  "description": "Housewares item 683",
+  "category": "Housewares",
+  "unit_cost": 34.5,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00684",
+  "description": "Fasteners item 684",
+  "category": "Fasteners",
+  "unit_cost": 3.5,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00685",
+  "description": "Housewares item 685",
+  "category": "Housewares",
+  "unit_cost": 5.77,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00686",
+  "description": "Janitorial item 686",
+  "category": "Janitorial",
+  "unit_cost": 16.45,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00687",
+  "description": "Housewares item 687",
+  "category": "Housewares",
+  "unit_cost": 12.04,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00688",
+  "description": "Tools item 688",
+  "category": "Tools",
+  "unit_cost": 55.24,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00689",
+  "description": "Paint item 689",
+  "category": "Paint",
+  "unit_cost": 39.46,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00690",
+  "description": "Hardware item 690",
+  "category": "Hardware",
+  "unit_cost": 2.3,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00691",
+  "description": "Paint item 691",
+  "category": "Paint",
+  "unit_cost": 22.58,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00692",
+  "description": "Plumbing item 692",
+  "category": "Plumbing",
+  "unit_cost": 6.85,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00693",
+  "description": "Tools item 693",
+  "category": "Tools",
+  "unit_cost": 23.26,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00694",
+  "description": "Tools item 694",
+  "category": "Tools",
+  "unit_cost": 8.87,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00695",
+  "description": "Paint item 695",
+  "category": "Paint",
+  "unit_cost": 14.97,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00696",
+  "description": "Lawn & Garden item 696",
+  "category": "Lawn & Garden",
+  "unit_cost": 54.39,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00697",
+  "description": "Housewares item 697",
+  "category": "Housewares",
+  "unit_cost": 44.06,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00698",
+  "description": "Fasteners item 698",
+  "category": "Fasteners",
+  "unit_cost": 9.2,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00699",
+  "description": "Housewares item 699",
+  "category": "Housewares",
+  "unit_cost": 38.5,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00700",
+  "description": "Hardware item 700",
+  "category": "Hardware",
+  "unit_cost": 51.16,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00701",
+  "description": "Tools item 701",
+  "category": "Tools",
+  "unit_cost": 0.97,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00702",
+  "description": "Seasonal item 702",
+  "category": "Seasonal",
+  "unit_cost": 25.99,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00703",
+  "description": "Hardware item 703",
+  "category": "Hardware",
+  "unit_cost": 31.27,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00704",
+  "description": "Fasteners item 704",
+  "category": "Fasteners",
+  "unit_cost": 26.77,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00705",
+  "description": "Plumbing item 705",
+  "category": "Plumbing",
+  "unit_cost": 23.23,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00706",
+  "description": "Janitorial item 706",
+  "category": "Janitorial",
+  "unit_cost": 40.78,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00707",
+  "description": "Fasteners item 707",
+  "category": "Fasteners",
+  "unit_cost": 32.93,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00708",
+  "description": "Seasonal item 708",
+  "category": "Seasonal",
+  "unit_cost": 54.6,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00709",
+  "description": "Janitorial item 709",
+  "category": "Janitorial",
+  "unit_cost": 37.5,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00710",
+  "description": "Tools item 710",
+  "category": "Tools",
+  "unit_cost": 36.86,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00711",
+  "description": "Lawn & Garden item 711",
+  "category": "Lawn & Garden",
+  "unit_cost": 57.21,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00712",
+  "description": "Plumbing item 712",
+  "category": "Plumbing",
+  "unit_cost": 18.52,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00713",
+  "description": "Hardware item 713",
+  "category": "Hardware",
+  "unit_cost": 51.01,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00714",
+  "description": "Housewares item 714",
+  "category": "Housewares",
+  "unit_cost": 41.73,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00715",
+  "description": "Tools item 715",
+  "category": "Tools",
+  "unit_cost": 33.65,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00716",
+  "description": "Electrical item 716",
+  "category": "Electrical",
+  "unit_cost": 34.24,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00717",
+  "description": "Electrical item 717",
+  "category": "Electrical",
+  "unit_cost": 11.49,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00718",
+  "description": "Fasteners item 718",
+  "category": "Fasteners",
+  "unit_cost": 13.9,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00719",
+  "description": "Electrical item 719",
+  "category": "Electrical",
+  "unit_cost": 32.22,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00720",
+  "description": "Electrical item 720",
+  "category": "Electrical",
+  "unit_cost": 33.6,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00721",
+  "description": "Fasteners item 721",
+  "category": "Fasteners",
+  "unit_cost": 44.35,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00722",
+  "description": "Lawn & Garden item 722",
+  "category": "Lawn & Garden",
+  "unit_cost": 41.03,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00723",
+  "description": "Seasonal item 723",
+  "category": "Seasonal",
+  "unit_cost": 33.39,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00724",
+  "description": "Seasonal item 724",
+  "category": "Seasonal",
+  "unit_cost": 6.84,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00725",
+  "description": "Electrical item 725",
+  "category": "Electrical",
+  "unit_cost": 34.13,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00726",
+  "description": "Janitorial item 726",
+  "category": "Janitorial",
+  "unit_cost": 4.21,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00727",
+  "description": "Hardware item 727",
+  "category": "Hardware",
+  "unit_cost": 1.7,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00728",
+  "description": "Housewares item 728",
+  "category": "Housewares",
+  "unit_cost": 18.56,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00729",
+  "description": "Fasteners item 729",
+  "category": "Fasteners",
+  "unit_cost": 37.57,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00730",
+  "description": "Tools item 730",
+  "category": "Tools",
+  "unit_cost": 10.75,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00731",
+  "description": "Hardware item 731",
+  "category": "Hardware",
+  "unit_cost": 49.68,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00732",
+  "description": "Seasonal item 732",
+  "category": "Seasonal",
+  "unit_cost": 44.45,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00733",
+  "description": "Hardware item 733",
+  "category": "Hardware",
+  "unit_cost": 49.14,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00734",
+  "description": "Seasonal item 734",
+  "category": "Seasonal",
+  "unit_cost": 20.18,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00735",
+  "description": "Electrical item 735",
+  "category": "Electrical",
+  "unit_cost": 15.87,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00736",
+  "description": "Hardware item 736",
+  "category": "Hardware",
+  "unit_cost": 50.42,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00737",
+  "description": "Hardware item 737",
+  "category": "Hardware",
+  "unit_cost": 29.69,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00738",
+  "description": "Plumbing item 738",
+  "category": "Plumbing",
+  "unit_cost": 9.69,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00739",
+  "description": "Lawn & Garden item 739",
+  "category": "Lawn & Garden",
+  "unit_cost": 50.3,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00740",
+  "description": "Seasonal item 740",
+  "category": "Seasonal",
+  "unit_cost": 59.84,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00741",
+  "description": "Hardware item 741",
+  "category": "Hardware",
+  "unit_cost": 2.27,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00742",
+  "description": "Housewares item 742",
+  "category": "Housewares",
+  "unit_cost": 52.49,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00743",
+  "description": "Janitorial item 743",
+  "category": "Janitorial",
+  "unit_cost": 49.24,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00744",
+  "description": "Housewares item 744",
+  "category": "Housewares",
+  "unit_cost": 58.08,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00745",
+  "description": "Janitorial item 745",
+  "category": "Janitorial",
+  "unit_cost": 31.41,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00746",
+  "description": "Electrical item 746",
+  "category": "Electrical",
+  "unit_cost": 19.23,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00747",
+  "description": "Hardware item 747",
+  "category": "Hardware",
+  "unit_cost": 13.31,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00748",
+  "description": "Tools item 748",
+  "category": "Tools",
+  "unit_cost": 34.96,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00749",
+  "description": "Tools item 749",
+  "category": "Tools",
+  "unit_cost": 1.15,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00750",
+  "description": "Electrical item 750",
+  "category": "Electrical",
+  "unit_cost": 2.01,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00751",
+  "description": "Janitorial item 751",
+  "category": "Janitorial",
+  "unit_cost": 3.49,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00752",
+  "description": "Plumbing item 752",
+  "category": "Plumbing",
+  "unit_cost": 16.94,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00753",
+  "description": "Paint item 753",
+  "category": "Paint",
+  "unit_cost": 21.92,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00754",
+  "description": "Plumbing item 754",
+  "category": "Plumbing",
+  "unit_cost": 59.54,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00755",
+  "description": "Fasteners item 755",
+  "category": "Fasteners",
+  "unit_cost": 52.45,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00756",
+  "description": "Fasteners item 756",
+  "category": "Fasteners",
+  "unit_cost": 22.28,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00757",
+  "description": "Electrical item 757",
+  "category": "Electrical",
+  "unit_cost": 52.47,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00758",
+  "description": "Paint item 758",
+  "category": "Paint",
+  "unit_cost": 57.81,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00759",
+  "description": "Seasonal item 759",
+  "category": "Seasonal",
+  "unit_cost": 51.31,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00760",
+  "description": "Seasonal item 760",
+  "category": "Seasonal",
+  "unit_cost": 43.17,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00761",
+  "description": "Tools item 761",
+  "category": "Tools",
+  "unit_cost": 40.57,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00762",
+  "description": "Electrical item 762",
+  "category": "Electrical",
+  "unit_cost": 48.71,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00763",
+  "description": "Electrical item 763",
+  "category": "Electrical",
+  "unit_cost": 1.23,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00764",
+  "description": "Lawn & Garden item 764",
+  "category": "Lawn & Garden",
+  "unit_cost": 34.47,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00765",
+  "description": "Janitorial item 765",
+  "category": "Janitorial",
+  "unit_cost": 4.73,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00766",
+  "description": "Paint item 766",
+  "category": "Paint",
+  "unit_cost": 43.82,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00767",
+  "description": "Tools item 767",
+  "category": "Tools",
+  "unit_cost": 5.15,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00768",
+  "description": "Fasteners item 768",
+  "category": "Fasteners",
+  "unit_cost": 35.43,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00769",
+  "description": "Housewares item 769",
+  "category": "Housewares",
+  "unit_cost": 21.93,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00770",
+  "description": "Fasteners item 770",
+  "category": "Fasteners",
+  "unit_cost": 50.44,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00771",
+  "description": "Paint item 771",
+  "category": "Paint",
+  "unit_cost": 53.95,
+  "case_pack": 24,
+  "is_active": false
+ },
+ {
+  "item_id": "I00772",
+  "description": "Plumbing item 772",
+  "category": "Plumbing",
+  "unit_cost": 37.89,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00773",
+  "description": "Electrical item 773",
+  "category": "Electrical",
+  "unit_cost": 3.62,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00774",
+  "description": "Janitorial item 774",
+  "category": "Janitorial",
+  "unit_cost": 17.53,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00775",
+  "description": "Electrical item 775",
+  "category": "Electrical",
+  "unit_cost": 15.11,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00776",
+  "description": "Janitorial item 776",
+  "category": "Janitorial",
+  "unit_cost": 3.68,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00777",
+  "description": "Janitorial item 777",
+  "category": "Janitorial",
+  "unit_cost": 21.0,
+  "case_pack": 4,
+  "is_active": false
+ },
+ {
+  "item_id": "I00778",
+  "description": "Paint item 778",
+  "category": "Paint",
+  "unit_cost": 32.59,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00779",
+  "description": "Hardware item 779",
+  "category": "Hardware",
+  "unit_cost": 13.36,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00780",
+  "description": "Hardware item 780",
+  "category": "Hardware",
+  "unit_cost": 39.22,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00781",
+  "description": "Tools item 781",
+  "category": "Tools",
+  "unit_cost": 11.13,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00782",
+  "description": "Fasteners item 782",
+  "category": "Fasteners",
+  "unit_cost": 37.88,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00783",
+  "description": "Janitorial item 783",
+  "category": "Janitorial",
+  "unit_cost": 24.45,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00784",
+  "description": "Hardware item 784",
+  "category": "Hardware",
+  "unit_cost": 55.58,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00785",
+  "description": "Tools item 785",
+  "category": "Tools",
+  "unit_cost": 4.12,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00786",
+  "description": "Tools item 786",
+  "category": "Tools",
+  "unit_cost": 10.08,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00787",
+  "description": "Plumbing item 787",
+  "category": "Plumbing",
+  "unit_cost": 32.15,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00788",
+  "description": "Tools item 788",
+  "category": "Tools",
+  "unit_cost": 25.86,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00789",
+  "description": "Seasonal item 789",
+  "category": "Seasonal",
+  "unit_cost": 9.88,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00790",
+  "description": "Electrical item 790",
+  "category": "Electrical",
+  "unit_cost": 44.67,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00791",
+  "description": "Housewares item 791",
+  "category": "Housewares",
+  "unit_cost": 45.99,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00792",
+  "description": "Seasonal item 792",
+  "category": "Seasonal",
+  "unit_cost": 58.66,
+  "case_pack": 12,
+  "is_active": true
+ },
+ {
+  "item_id": "I00793",
+  "description": "Tools item 793",
+  "category": "Tools",
+  "unit_cost": 31.78,
+  "case_pack": 6,
+  "is_active": true
+ },
+ {
+  "item_id": "I00794",
+  "description": "Hardware item 794",
+  "category": "Hardware",
+  "unit_cost": 33.84,
+  "case_pack": 1,
+  "is_active": true
+ },
+ {
+  "item_id": "I00795",
+  "description": "Tools item 795",
+  "category": "Tools",
+  "unit_cost": 9.72,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00796",
+  "description": "Fasteners item 796",
+  "category": "Fasteners",
+  "unit_cost": 56.27,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00797",
+  "description": "Hardware item 797",
+  "category": "Hardware",
+  "unit_cost": 32.96,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00798",
+  "description": "Plumbing item 798",
+  "category": "Plumbing",
+  "unit_cost": 16.14,
+  "case_pack": 24,
+  "is_active": true
+ },
+ {
+  "item_id": "I00799",
+  "description": "Plumbing item 799",
+  "category": "Plumbing",
+  "unit_cost": 54.25,
+  "case_pack": 4,
+  "is_active": true
+ },
+ {
+  "item_id": "I00800",
+  "description": "Tools item 800",
+  "category": "Tools",
+  "unit_cost": 46.86,
+  "case_pack": 4,
+  "is_active": true
+ }
+]
